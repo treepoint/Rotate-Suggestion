@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rotate Suggestion</string>
+    <string name="overlay_not_enabled">Разрешите отображение поверх других приложений</string>
+    <string name="start_service">Запустить сервис</string>
+    <string name="stop_service">Остановить сервис</string>
+    <string name="service_running">Сервис запущен</string>
+    <string name="service_stopped">Сервис остановлен</string>
+ 
+    <string name="overlay_visible_duration_title">Время отображения иконки, секунды</string>
+    <string name="optimize_battery">Отключить экономику заряда</string>
+    <string name="service_blocked_battery">Сервис не запущен. Отключите экономику заряда и попробуйте снова</string>
+    <string name="grant_write_settings">Выдать разрешение на системные настройки</string>
+    <string name="foreground_service_type_special_use">Rotate Suggestion services</string>
+    <string name="appearance_title">Внешний вид иконки</string>
+    <string name="appearance_summary">Настройте цвет, размер и прозрачность иконки поворота</string>
+    <string name="icon_style">Стиль иконки</string>
+    <string name="icon_color">Цвет иконки</string>
+    <string name="icon_bg_color">Цвет фона</string>
+  <string name="icon_size">Размер</string>
+    <string name="icon_opacity">Прозрачность</string>
+    <string name="icon_padding">Отступы внутри</string>
+    <string name="icon_offset">Отступ от краёв экрана</string>
+     <string name="permissions_title">Разрешения</string>
+    <string name="permission_overlay">Отображение поверх других приложений</string>
+    <string name="permission_battery">Отключение экономии заряда</string>
+    <string name="permission_write_settings">Изменение системных настроек</string>
+    <string name="permission_blacklist_accessibility">Черный список (доступ к приложениям)</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="language_title">Язык</string>
+    <string name="language_system">Как в системе</string>
+    <string name="language_english">Английский</string>
+    <string name="language_russian">Русский</string>
+    <string name="auto_start_title">Запускать сервис при старте системы</string>
+    <string name="auto_start_summary">Автоматически запускать сервис при включении устройства</string>
+    <string name="theme_title">Тема</string>
+    <string name="theme_system">Как в системе</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="btn_select">Выбрать</string>
+    <string name="status_granted">Предоставлено</string>
+    <string name="status_not_granted">Не предоставлено</string>
+    <string name="status_disabled">Отключена</string>
+    <string name="status_battery_blocked">Включена — сервис может быть убит</string>
+
+    <string name="dialog_color_icon_title">Выберите цвет иконки</string>
+    <string name="dialog_color_bg_title">Выберите цвет фона иконки</string>
+    <string name="dialog_brightness_label">Яркость</string>
+    <string name="dialog_icon_style_title">Выберите стиль иконки</string>
+    <string name="dialog_language_title">Язык</string>
+    <string name="dialog_language_system">Системный</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="dialog_apply">Применить</string>
+    <string name="dialog_theme_title">Тема</string>
+    <string name="dialog_theme_system">Системная</string>
+    <string name="dialog_theme_light">Светлая</string>
+    <string name="dialog_theme_dark">Тёмная</string>
+    <string name="dialog_close_description">Закрыть</string>
+
+    <string name="permission_query_all_packages">Доступ ко всем приложениям</string>
+
+    <string name="blacklist_title">Черный список</string>
+    <string name="blacklist_hint">Иконка поворота не будет показываться в этих приложениях</string>
+    <string name="blacklist_summary">Иконка не будет показываться в этих приложениях</string>
+    <string name="btn_specify">Указать</string>
+    <string name="blacklist_done">Готово</string>
+    <string name="blacklist_cancel">Отмена</string>
+    <string name="blacklist_search">Поиск</string>
+    <string name="blacklist_empty">Нет установленных приложений</string>
+    <string name="blacklist_usage_stats_prompt">Доступ ко всем приложениям предоставлен</string>
+    <string name="blacklist_a11y_not_enabled">Требуется разрешение</string>
+    <string name="btn_enable">Включить</string>
+</resources>

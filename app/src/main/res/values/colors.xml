@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="card_stroke">#FF424242</color>
+    <color name="purple_dark_500">#FF7C4DCC</color>
+    <color name="purple_dark_700">#FF651FFF</color>
+
+    <color name="dialog_bg_light">#FFF5F5F5</color>
+    <color name="dialog_bg_dark">#FF151515</color>
+    <color name="dialog_button_cancel_light">#FF757575</color>
+    <color name="dialog_button_cancel_dark">#FF9E9E9E</color>
+
+    <color name="status_success">#FF4CAF50</color>
+    <color name="status_error">#FFF44336</color>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="dialog_background" format="reference|color" />
+    <attr name="dialog_button_cancel" format="reference|color" />
+    <attr name="dialog_button_apply" format="reference|color" />
+    <attr name="dialog_text_primary" format="reference|color" />
+    <attr name="dialog_text_secondary" format="reference|color" />
+    <attr name="dialog_background_drawable" format="reference" />
+</resources>

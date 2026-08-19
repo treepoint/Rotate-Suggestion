@@ -1,0 +1,4 @@
+AndroidManifest.xml
+app/build
+out
+.gradle

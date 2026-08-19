@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rotate Suggestion</string>
+    <string name="overlay_not_enabled">Allow display over other apps</string>
+    <string name="start_service">Start service</string>
+    <string name="stop_service">Stop service</string>
+    <string name="service_running">Service started</string>
+    <string name="service_stopped">Service stopped</string>
+
+    <string name="overlay_visible_duration_title">Icon display time, seconds</string>
+    <string name="optimize_battery">Disable battery optimization</string>
+    <string name="service_blocked_battery">Service not started. Disable battery optimization and try again</string>
+    <string name="grant_write_settings">Grant system settings permission</string>
+    <string name="foreground_service_type_special_use">Rotate Suggestion services</string>
+    <string name="appearance_title">Icon appearance</string>
+    <string name="appearance_summary">Customize color, size and opacity of the rotation icon</string>
+    <string name="icon_style">Icon style</string>
+    <string name="icon_color">Icon color</string>
+    <string name="icon_bg_color">Background color</string>
+    <string name="icon_size">Size</string>
+    <string name="icon_opacity">Opacity</string>
+    <string name="icon_padding">Inner padding</string>
+    <string name="icon_offset">Screen edge offset</string>
+     <string name="permissions_title">Permissions</string>
+    <string name="permission_overlay">Display over other apps</string>
+    <string name="permission_battery">Disable battery optimization</string>
+    <string name="permission_write_settings">Change system settings</string>
+    <string name="permission_blacklist_accessibility">Blacklist (access to apps)</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="language_title">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_russian">Russian</string>
+    <string name="auto_start_title">Start service on system boot</string>
+    <string name="auto_start_summary">Automatically start the service when the device boots</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="btn_select">Select</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_not_granted">Not granted</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="status_battery_blocked">Enabled — service may be killed</string>
+
+    <string name="dialog_color_icon_title">Select icon color</string>
+    <string name="dialog_color_bg_title">Select icon background color</string>
+    <string name="dialog_brightness_label">Brightness</string>
+    <string name="dialog_icon_style_title">Select icon style</string>
+    <string name="dialog_language_title">Language</string>
+    <string name="dialog_language_system">System</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_apply">Apply</string>
+    <string name="dialog_theme_title">Theme</string>
+    <string name="dialog_theme_system">System</string>
+    <string name="dialog_theme_light">Light</string>
+    <string name="dialog_theme_dark">Dark</string>
+    <string name="dialog_close_description">Close</string>
+
+    <string name="permission_query_all_packages">Access to all apps</string>
+
+    <string name="blacklist_title">Blacklist</string>
+    <string name="blacklist_hint">Rotation icon will not be shown in these apps</string>
+    <string name="blacklist_summary">Icon will not be shown in these apps</string>
+    <string name="btn_specify">Specify</string>
+    <string name="blacklist_done">Done</string>
+    <string name="blacklist_cancel">Cancel</string>
+    <string name="blacklist_search">Search</string>
+    <string name="blacklist_empty">No installed apps</string>
+    <string name="blacklist_usage_stats_prompt">Access to all apps granted</string>
+    <string name="blacklist_a11y_not_enabled">Permission required</string>
+    <string name="btn_enable">Enable</string>
+</resources>

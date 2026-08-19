@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RotateSuggestion.Light" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="dialog_background">@color/dialog_bg_light</item>
+        <item name="dialog_button_cancel">@color/dialog_button_cancel_light</item>
+        <item name="dialog_button_apply">@color/purple_500</item>
+        <item name="dialog_text_primary">#FF000000</item>
+        <item name="dialog_text_secondary">#FF000000</item>
+        <item name="dialog_background_drawable">@drawable/dialog_bg_light</item>
+    </style>
+
+    <style name="Theme.RotateSuggestion.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/purple_dark_500</item>
+        <item name="colorPrimaryVariant">@color/purple_dark_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple_dark_700</item>
+        <item name="dialog_background">@color/dialog_bg_dark</item>
+        <item name="dialog_button_cancel">@color/dialog_button_cancel_dark</item>
+        <item name="dialog_button_apply">@color/purple_dark_500</item>
+        <item name="dialog_text_primary">#FFFFFFFF</item>
+        <item name="dialog_text_secondary">#FFFFFFFF</item>
+        <item name="dialog_background_drawable">@drawable/dialog_bg_dark</item>
+    </style>
+
+    <style name="Theme.RotateSuggestion.System" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/purple_dark_500</item>
+        <item name="colorPrimaryVariant">@color/purple_dark_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple_dark_700</item>
+        <item name="dialog_background">@color/dialog_bg_dark</item>
+        <item name="dialog_button_cancel">@color/dialog_button_cancel_dark</item>
+        <item name="dialog_button_apply">@color/purple_dark_500</item>
+        <item name="dialog_text_primary">#FFFFFFFF</item>
+        <item name="dialog_text_secondary">#FFFFFFFF</item>
+        <item name="dialog_background_drawable">@drawable/dialog_bg_dark</item>
+    </style>
+
+  </resources>
